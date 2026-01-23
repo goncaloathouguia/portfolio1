@@ -25,7 +25,8 @@ body * {
   /*Containers*/
   
   .image-section {
-    height: 100vh;
+    height: 200vh;
+    width: 50%;
     -webkit-text-align: center; /*works on Safari and Google Chrome*/
     text-align: center;
     background-color: #e6bc97de;
